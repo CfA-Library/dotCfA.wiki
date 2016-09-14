@@ -1,5 +1,4 @@
 ## Add your name and skills below!
----
 
 | Name        | skills           | 
 | ------------- |:-------------:| 
