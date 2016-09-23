@@ -1,8 +1,13 @@
 ## Add your name and skills below!
 
-| Name        | Skills        | Interests | Project Ideas |
+| Name        | Skills        | Interests | Project Ideas/ Hoping to Learn |
 | ------------|-------------| ------------- | ----------------- |
 | James Guillochon     | Programming: Python, Mathematica, FORTRAN, C/C++, Javascript, IDL  <br><br>Other: Web design, server management, parallel computing| Data access, tidal disruptions, supernovae, model selection |* Create a Swift and/or Chandra "live" for Twitter, like the @Hubble_live Twitter account. <br><br>* Create catalog of Brown Dwarfs from P. Brown's collection. <br><br>* Add physics to Mosfit, an MCMC light-curve fitting package. <br><br>* Create Python package for Schlafly & Finkbeiner that yields error bars, like IRSA page. |
 | Atish Kamble | Programming: Python, Scipy, Numpy, Matplotlib, Mathematica, Gnuplot, C <br><br>Astronomy related: Radio interferometry, AIPS | Supernovae, Gamma-Ray Bursts, Transients, Imaging | * Interfacing with the web catalogues and contributing to sne.space, github etc<br><br>* Modify a fitting program to implement "freezing" of fit parameters. <br><br> *  Build simple MCMC codes for fitting. |
 | Ashley Villar | Programming: Python <br><br> Astro Programs: ds9, xspec, dusty <br><br> Other: statistics, machine learning, scicomm | (Optical) Transients, Supernovae, Astro + Machine Learning, food | <br><br> * Scraping ATels for useful information <br><br> * contributing to sne.space |
-| Tarraneh Eftekhari | Programming: Python <br><br> Astro Programs: CASA, xspec <br><br> Other: HTML, CSS | Tidal disruption events, 21 cm cosmology, Radio interferometry | *Optimize MCMC fitting routines <br><br> *Automate pre-existing pipelines |
+| Tarraneh Eftekhari | Programming: Python <br><br> Astro Programs: CASA, xspec <br><br> Other: HTML, CSS | Tidal disruption events, 21 cm cosmology, Radio interferometry | * Optimize MCMC fitting routines <br><br> * Automate pre-existing pipelines |
+| Trae Winter | Python, IDL | | * Electronic Hacks <br><br> * Improved workflows/Better pipeline processes <br><br> * new programming tips and tricks |
+| Rudy |Python, Jupyter Notebooks, X-ray Analysis, Imaging Analysis | | * Natural Language Processing  |
+| Penny Qian | Python, Github, Data Visualization | | * Machine learning <br><br> * D3.js|
+| Phil Cowperthwaite | | |
+| Denis Barkats | Specialist in fighting against Murphy's laws. |  |  * developing and maintaining large pipelines which use various forms of  version control <br><br> * data exploration and data mining<br><br> * methods and tools others in the field use to do their day-to-day data analysis. |
