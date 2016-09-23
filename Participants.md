@@ -7,7 +7,7 @@
 | Ashley Villar | Programming: Python <br><br> Astro Programs: ds9, xspec, dusty <br><br> Other: statistics, machine learning, scicomm | (Optical) Transients, Supernovae, Astro + Machine Learning, food | <br><br> * Scraping ATels for useful information <br><br> * contributing to sne.space |
 | Tarraneh Eftekhari | Programming: Python <br><br> Astro Programs: CASA, xspec <br><br> Other: HTML, CSS | Tidal disruption events, 21 cm cosmology, Radio interferometry | * Optimize MCMC fitting routines <br><br> * Automate pre-existing pipelines |
 | Trae Winter | Python, IDL | | * Electronic Hacks <br><br> * Improved workflows/Better pipeline processes <br><br> * new programming tips and tricks |
-| Rudy |Python, Jupyter Notebooks, X-ray Analysis, Imaging Analysis | | * Natural Language Processing  |
+| Rudy Montez |Python, Jupyter Notebooks, X-ray Analysis, Imaging Analysis | | * Natural Language Processing  |
 | Penny Qian | Python, Github, Data Visualization | | * Machine learning <br><br> * D3.js|
 | Phil Cowperthwaite | | |
 | Denis Barkats | Specialist in fighting against Murphy's laws. |  |  * developing and maintaining large pipelines which use various forms of  version control <br><br> * data exploration and data mining<br><br> * methods and tools others in the field use to do their day-to-day data analysis. |
