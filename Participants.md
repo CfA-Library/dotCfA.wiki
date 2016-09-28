@@ -12,3 +12,6 @@
 | Phil Cowperthwaite | | |
 | Denis Barkats | Specialist in fighting against Murphy's laws. |  |  * developing and maintaining large pipelines which use various forms of  version control <br><br> * data exploration and data mining<br><br> * methods and tools others in the field use to do their day-to-day data analysis. |
 | Peter Williams | All sorts of computer stuff, stats, radio data | Many and varied | Productizing [my command-line bibliography manager](https://github.com/pkgw/bibtools) |
+| Lehman Garrison | | | |
+| Matt Nicholl | | | |
+| Kaisey Mandel | | | |
