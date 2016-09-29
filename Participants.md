@@ -15,4 +15,4 @@
 | Lehman Garrison | | | |
 | Matt Nicholl | | | |
 | Kaisey Mandel | | | |
-| Aneta Siemiginowska | Sherpa modeling and fitting application for Python |
+| Aneta Siemiginowska | Sherpa modeling and fitting application for Python, X-ray Analysis, Astrostatistics, Jupyter Notebooks | 
