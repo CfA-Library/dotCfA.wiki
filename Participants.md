@@ -15,9 +15,11 @@
 | Lehman Garrison | | | |
 | Matt Nicholl | | | |
 | Kaisey Mandel | | | |
+| John ZuHone | | | Python, Julia, yt, simulations |
 | Aneta Siemiginowska | Sherpa modeling and fitting application for Python, X-ray Analysis, Astrostatistics, Jupyter Notebooks | 
 | Ben Johnson | Programming: Python, FORTRAN, MPI parallel computing, github<br><br>Other: Stats, MCMC + Nested sampling, galaxy and stellar spectral models | Many | * learn some web skills<br><br> * understand and build a python package for slice sampling along Hamiltonian trajectories, add parallelization to [squish](https://github.com/bd-j/squish) <br><br>* hack on issues (minor bugs and features) for [fsps](https://github.com/cconroy20/fsps) and [python-fsps](https://github.com/dfm/python-fsps) <br><br>* interface existing advanced eclipsing binary lightcurve models with MCMC bayesian fitters. |
 | Fernando Becerra | Programming: Python. <br><br> Web: HTML, CSS, Javascript, D3.js | |* Data Visualization! Bring your ideas and we'll try to implement them on D3. Get some inspiration [here](https://github.com/d3/d3/wiki/Gallery) |
 | Philip Mocz | | | |
 | Omar Laurino | Python/Java/Groovy<br><br> HTML/CSS/Javascript<br><br> Sherpa | Many | Dockerize Sherpa<br><br> Interface Sherpa with Bokeh or other data visualization tools<br><br> Interested in working on machine learning projects|
 | Tom Aldcroft | Python, Astropy (code and development process), GitHub, Jupyter, some Django | Developing Astropy, teaching Python / Astropy, recruiting Astropy developers, Raspberry Pi | Build Raspberry Pi temperature and weather sensing station and web site, get ideas for web interfaces that would benefit Chandra operations |
+| Harshil Kamdar | | | |
