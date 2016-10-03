@@ -20,3 +20,4 @@
 | Fernando Becerra | Programming: Python. <br><br> Web: HTML, CSS, Javascript, D3.js | |* Data Visualization! Bring your ideas and we'll try to implement them on D3. Get some inspiration [here](https://github.com/d3/d3/wiki/Gallery) |
 | Philip Mocz | | | |
 | Omar Laurino | Python/Java/Groovy<br><br> HTML/CSS/Javascript<br><br> Sherpa | Many | Dockerize Sherpa<br><br> Interface Sherpa with Bokeh or other data visualization tools<br><br> Interested in working on machine learning projects|
+| Tom Aldcroft | Python, Astropy (code and development process), GitHub, Jupyter, some Django | Developing Astropy, teaching Python / Astropy, recruiting Astropy developers | Start work on Astropy time series class, get ideas for web interfaces that would benefit Chandra operations |
