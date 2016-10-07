@@ -1,1 +1,0 @@
-The results of the day will be posted here.
